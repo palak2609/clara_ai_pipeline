@@ -1,0 +1,7 @@
+CHANGELOG - 2026-03-06 16:40:50
+============================================================
+
+Changes from v1 to v2:
+
+• business_hours: '9am to 5pm' → '8am to 6pm'
+• emergency_routing: 'transfer to technician' → 'transfer directly to technician'

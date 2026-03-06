@@ -1,0 +1,1 @@
+This is the onboarding call. Hours should now be 8am to 6pm and route emergencies directly to technician.

@@ -1,0 +1,14 @@
+{
+    "company_name": "Abc Fire Protection",
+    "business_hours": "8am to 6pm",
+    "services_supported": [
+        "sprinkler repair",
+        "fire alarm service",
+        "HVAC service"
+    ],
+    "emergency_definition": [
+        "sprinkler leak",
+        "fire alarm triggered"
+    ],
+    "emergency_routing": "transfer directly to technician"
+}
